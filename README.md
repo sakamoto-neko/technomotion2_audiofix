@@ -58,8 +58,8 @@ With no arguments, the script looks for `TECHMO.exe` in the current folder first
 ### Patch a game folder from anywhere
 
 ```
-python apply_preview_fix.py "F:\Technomotion 2\Game"
-python apply_preview_fix.py "F:\Technomotion 2\Game\TECHMO.exe"
+python apply_preview_fix.py "\path\to\Technomotion 2\Game"
+python apply_preview_fix.py "\path\to\Technomotion 2\Game\TECHMO.exe"
 ```
 
 When patching in place:
